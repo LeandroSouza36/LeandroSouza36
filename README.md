@@ -17,10 +17,7 @@
 Desenvolvedor web com foco em **back-end PHP** e aplicações completas com **MySQL** e **JavaScript**.
 Gosto de transformar ideias em sistemas que funcionam de verdade: redes sociais, jogos no navegador, automações e sistemas de gestão.
 
-- 🔭 Atualmente desenvolvendo o **Retroway / Chat de Áudio**, uma rede social de áudio em PHP + MySQL
 - 🌱 Estudando **DevOps**, pipelines de CI/CD e boas práticas de versionamento com Git
-- 🛠️ Também atuo com **suporte técnico / help desk** (hardware, impressoras, redes e sistemas)
-- 🌎 Inglês avançado
 - 📫 Aberto a oportunidades **remotas** ou em **Teresina - PI**
 
 ---
